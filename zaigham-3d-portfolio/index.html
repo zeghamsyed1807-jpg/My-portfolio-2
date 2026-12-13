@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html data-bs-theme="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZAIGHAM SHAH — Full Stack Developer &amp; Software Engineer</title>
+<!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<!-- Custom Preloader -->
+<div aria-hidden="true" id="preloader">
+<div class="preloader-logo">
+<span class="brand-badge">ZS</span>
+<span class="text-gradient">ZAIGHAM SHAH</span>
+</div>
+<div class="preloader-bar-wrap">
+<div class="preloader-bar"></div>
+</div>
+</div>
+<!-- Custom Mouse Cursor & Ambient Glow -->
+<div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
+<div aria-hidden="true" class="cursor-ring" id="cursor-ring"></div>
+<div aria-hidden="true" id="mouse-glow"></div>
+<!-- Global Background Layers -->
+<div aria-hidden="true" class="bg-ambient-orbs">
+<div class="ambient-orb ambient-orb-1 parallax-layer" data-speed="0.03"></div>
+<div class="ambient-orb ambient-orb-2 parallax-layer" data-speed="-0.04"></div>
+<div class="ambient-orb ambient-orb-3 parallax-layer" data-speed="0.02"></div>
+</div>
+<div aria-hidden="true" class="bg-grid-layer"></div>
+<canvas aria-hidden="true" id="particles-canvas"></canvas>
+<!-- Navigation -->
+<header>
+<nav aria-label="Primary Navigation" class="navbar navbar-expand-lg navbar-premium" id="mainNavbar">
+<div class="container">
+<a class="brand-mark" href="#hero">
+<span class="brand-badge">ZS</span>
+<span>ZAIGHAM SHAH</span>
+</a>
+<button aria-controls="mobileNavDrawer" aria-label="Toggle navigation" class="navbar-toggler navbar-toggler-custom d-lg-none" data-bs-target="#mobileNavDrawer" data-bs-toggle="offcanvas" type="button">
+<i class="bi bi-list fs-4"></i>
+</button>
+<div class="collapse navbar-collapse justify-content-center d-none d-lg-flex">
+<ul class="navbar-nav nav-pill-group gap-1">
+<li class="nav-item"><a class="nav-link nav-link-custom active" href="#hero">Home</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#journey">Journey</a></li>
+<li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div class="d-none d-lg-flex align-items-center">
+<a class="btn-magnetic btn-primary-glow py-2 px-3 fs-6" href="#contact">
+<span>Hire Me</span>
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</div>
+</div>
+</nav>
+<!-- Mobile Navigation Offcanvas -->
+<div aria-labelledby="mobileNavLabel" class="offcanvas offcanvas-end offcanvas-premium text-light" id="mobileNavDrawer" tabindex="-1">
+<div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+<div class="brand-mark" id="mobileNavLabel">
+<span class="brand-badge">ZS</span>
+<span>ZAIGHAM SHAH</span>
+</div>
+<button aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body d-flex flex-column justify-content-between py-4">
+<ul class="navbar-nav gap-2 fs-5 font-display">
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#hero">01. Home</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#about">02. About Me</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#skills">03. Skills &amp; Tech</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#projects">04. Featured Projects</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#services">05. My Services</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#journey">06. My Journey</a></li>
+<li class="nav-item"><a class="nav-link text-light mobile-nav-link" href="#contact">07. Contact</a></li>
+</ul>
+<div class="pt-4 border-top border-secondary border-opacity-25">
+<a class="btn-magnetic btn-primary-glow w-100 mobile-nav-link" href="#contact">
+<span>Let's Talk</span>
+<i class="bi bi-arrow-right"></i>
+</a>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- ======================================================================
+         1. HERO SECTION
+         ====================================================================== -->
+<section class="hero-section" id="hero">
+<div class="container">
+<div class="row align-items-center gy-5">
+<div class="col-lg-7">
+<div class="status-pill reveal is-visible">
+<span class="status-dot"></span>
+<span>Available for Projects</span>
+</div>
+<div class="hero-name reveal is-visible reveal-delay-1">ZAIGHAM SHAH</div>
+<h1 class="hero-headline text-gradient reveal is-visible reveal-delay-2">
+              BUILDING DIGITAL EXPERIENCES THAT MATTER.
+            </h1>
+<div class="hero-typing-row reveal is-visible reveal-delay-3">
+<span class="text-secondary">&gt;_</span>
+<span class="text-accent-gradient fw-semibold" id="typing-text">Full Stack Developer</span>
+<span aria-hidden="true" class="typing-cursor"></span>
+</div>
+<p class="hero-intro reveal is-visible reveal-delay-4">
+              Full Stack Developer &amp; Software Engineer crafting high-performance, interactive web interfaces and scalable digital products with precision engineering and modern visual craft.
+            </p>
+<div class="d-flex flex-wrap gap-3 reveal is-visible reveal-delay-4">
+<a class="btn-magnetic btn-primary-glow" href="#projects">
+<span>Explore My Work</span>
+<i class="bi bi-arrow-down-right"></i>
+</a>
+<a class="btn-magnetic btn-glass-outline" href="#contact">
+<span>Let's Talk</span>
+<i class="bi bi-chat-dots"></i>
+</a>
+</div>
+</div>
+<div class="col-lg-5">
+<div aria-label="Futuristic 3D abstract developer core animation" class="hero-3d-stage parallax-layer" data-speed="-0.025">
+<div class="orbit-ring orbit-ring-1"></div>
+<div class="orbit-ring orbit-ring-2"></div>
+<div class="core-sphere"></div>
+<div class="cube-3d-wrapper">
+<div class="cube-face front">&lt;UI /&gt;</div>
+<div class="cube-face back">JS / PY</div>
+<div class="cube-face right">BS5</div>
+<div class="cube-face left">CSS3</div>
+<div class="cube-face top">HTML5</div>
+<div class="cube-face bottom">GIT</div>
+</div>
+<div class="floating-chip floating-chip-1">
+<i class="bi bi-cpu text-info"></i>
+<span>Full Stack Ready</span>
+</div>
+<div class="floating-chip floating-chip-2">
+<i class="bi bi-lightning-charge-fill text-warning"></i>
+<span>60 FPS Motion</span>
+</div>
+<div class="floating-chip floating-chip-3">
+<i class="bi bi-code-slash text-primary"></i>
+<span>Clean Architecture</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         2. ABOUT ME SECTION
+         ====================================================================== -->
+<section class="section-pad" id="about">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-5 reveal">
+<div class="glass-card glow-card profile-card p-4">
+<div class="profile-avatar-wrap mb-4">
+<img src="images/Gemini_Generated_Image_ekc8xlekc8xlekc8.jpeg">
+</div>
+<div class="d-flex justify-content-between align-items-start mb-3">
+<div>
+<h3 class="font-display h4 fw-bold mb-1">Zaigham Shah</h3>
+<p class="font-mono small text-info mb-0">Full Stack Developer / Software Engineer</p>
+</div>
+<span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-3 py-2">
+                  Open to Work
+                </span>
+</div>
+<p class="small text-secondary mb-3">
+                Focused on clean semantic code, responsive systems, and expressive frontend engineering backed by Python.
+              </p>
+<div class="d-flex flex-wrap gap-2">
+<span class="tech-pill">HTML5 / CSS3</span>
+<span class="tech-pill">Bootstrap 5</span>
+<span class="tech-pill">JavaScript</span>
+<span class="tech-pill">Python</span>
+</div>
+</div>
+</div>
+<div class="col-lg-7 reveal reveal-delay-1">
+<span class="section-eyebrow">About Me</span>
+<h2 class="section-title text-gradient">
+              Engineering interfaces where clarity meets futuristic motion.
+            </h2>
+<p class="text-secondary fs-5 mb-3">
+              I'm <strong class="text-white">Zaigham Shah</strong>, a passionate Full Stack Developer and Software Engineer dedicated to building responsive, fast, and memorable web applications.
+            </p>
+<p class="text-secondary mb-4">
+              My journey started with a deep curiosity for how the web works—mastering semantic HTML5, modern CSS3 layouts, and Bootstrap 5 before diving into interactive Vanilla JavaScript, real-world internship experience, and Python backend development. Every project is an opportunity to refine usability, performance, and visual polish.
+            </p>
+<!-- Animated Statistics Counters -->
+<div class="row g-3 mt-2">
+<div class="col-sm-4">
+<div class="stat-box glow-card">
+<div class="stat-number text-accent-gradient tabular-nums">
+<span class="counter" data-target="24">0</span>+
+                  </div>
+<div class="small text-secondary fw-medium">Projects Completed</div>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="stat-box glow-card">
+<div class="stat-number text-accent-gradient tabular-nums">
+<span class="counter" data-target="12">0</span>+
+                  </div>
+<div class="small text-secondary fw-medium">Technologies Learned</div>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="stat-box glow-card">
+<div class="stat-number text-accent-gradient tabular-nums">
+<span class="counter" data-target="3">0</span>+
+                  </div>
+<div class="small text-secondary fw-medium">Years of Learning</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         3. SKILLS & TECHNOLOGIES
+         ====================================================================== -->
+<section class="section-pad" id="skills">
+<div class="container">
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5 reveal">
+<div>
+<span class="section-eyebrow">Skills &amp; Technologies</span>
+<h2 class="section-title text-gradient mb-0">Core Technical Arsenal</h2>
+</div>
+<div aria-label="Filter skills" class="d-flex flex-wrap gap-2" role="group">
+<button class="skill-filter-btn active" data-filter="all" type="button">All</button>
+<button class="skill-filter-btn" data-filter="frontend" type="button">Frontend</button>
+<button class="skill-filter-btn" data-filter="backend" type="button">Backend &amp; Workflow</button>
+</div>
+</div>
+<div class="row g-4" id="skills-grid">
+<!-- HTML5 -->
+<div class="col-md-6 col-lg-4 skill-item reveal" data-category="frontend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-filetype-html"></i></div>
+<span class="font-mono small text-info tabular-nums">95%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">HTML5</h3>
+<p class="small text-secondary mb-0">Semantic architecture, accessibility landmarks, and SEO-ready document structure.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="95%"></div>
+</div>
+</div>
+</div>
+<!-- CSS3 -->
+<div class="col-md-6 col-lg-4 skill-item reveal reveal-delay-1" data-category="frontend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-filetype-css"></i></div>
+<span class="font-mono small text-info tabular-nums">92%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">CSS3</h3>
+<p class="small text-secondary mb-0">Custom Grid/Flexbox systems, keyframe animations, glassmorphism, and 3D transforms.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="92%"></div>
+</div>
+</div>
+</div>
+<!-- Bootstrap 5 -->
+<div class="col-md-6 col-lg-4 skill-item reveal reveal-delay-2" data-category="frontend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-bootstrap"></i></div>
+<span class="font-mono small text-info tabular-nums">90%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">Bootstrap 5</h3>
+<p class="small text-secondary mb-0">Rapid responsive grids, offcanvas drawers, modals, and customized utility themes.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="90%"></div>
+</div>
+</div>
+</div>
+<!-- JavaScript -->
+<div class="col-md-6 col-lg-4 skill-item reveal" data-category="frontend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-filetype-js"></i></div>
+<span class="font-mono small text-info tabular-nums">86%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">JavaScript</h3>
+<p class="small text-secondary mb-0">DOM orchestration, IntersectionObserver, Canvas API, async flows, and micro-interactions.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="86%"></div>
+</div>
+</div>
+</div>
+<!-- Python -->
+<div class="col-md-6 col-lg-4 skill-item reveal reveal-delay-1" data-category="backend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-terminal"></i></div>
+<span class="font-mono small text-info tabular-nums">78%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">Python</h3>
+<p class="small text-secondary mb-0">Backend scripting, RESTful API fundamentals, automation, and server-side problem solving.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="78%"></div>
+</div>
+</div>
+</div>
+<!-- Git & GitHub -->
+<div class="col-md-6 col-lg-4 skill-item reveal reveal-delay-2" data-category="backend">
+<div class="glass-card glow-card skill-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<div class="skill-icon-box"><i class="bi bi-git"></i></div>
+<span class="font-mono small text-info tabular-nums">88%</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-1">Git &amp; GitHub</h3>
+<p class="small text-secondary mb-0">Clean branching workflows, pull requests, version history, and collaborative shipping.</p>
+<div class="skill-progress-track">
+<div class="skill-progress-fill" data-width="88%"></div>
+</div>
+</div>
+</div>
+<!-- Responsive Web Design -->
+<div class="col-12 skill-item reveal" data-category="frontend">
+<div class="glass-card glow-card skill-card">
+<div class="row align-items-center g-3">
+<div class="col-md-8">
+<div class="d-flex align-items-center gap-3 mb-2">
+<div class="skill-icon-box"><i class="bi bi-phone-landscape"></i></div>
+<div>
+<h3 class="font-display h5 fw-bold mb-0">Responsive Web Design</h3>
+<span class="font-mono small text-info">Mobile-First &amp; Multi-Viewport Systems</span>
+</div>
+</div>
+<p class="small text-secondary mb-0">Fluid typography, adaptive grids, and touch-friendly layouts across Desktop, Laptop, Tablet, and Mobile.</p>
+</div>
+<div class="col-md-4">
+<div class="d-flex justify-content-between font-mono small text-info mb-1">
+<span>Mastery</span>
+<span class="tabular-nums">94%</span>
+</div>
+<div class="skill-progress-track mt-0">
+<div class="skill-progress-fill" data-width="94%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         4. FEATURED PROJECTS
+         ====================================================================== -->
+<section class="section-pad" id="projects">
+<div class="container">
+<div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-4 mb-5 reveal">
+<div>
+<span class="section-eyebrow">Featured Projects Showcase</span>
+<h2 class="section-title text-gradient mb-2">Selected Digital Builds</h2>
+<p class="text-secondary mb-0" style="max-width: 54ch;">Interactive web experiences engineered for speed, visual impact, and seamless responsiveness across every viewport.</p>
+</div>
+<div aria-label="Filter featured projects" class="d-flex flex-wrap gap-2" role="group">
+<button class="skill-filter-btn project-filter-btn active" data-project-filter="all" type="button">All Projects (4)</button>
+<button class="skill-filter-btn project-filter-btn" data-project-filter="creative" type="button">Creative UI</button>
+<button class="skill-filter-btn project-filter-btn" data-project-filter="ecommerce" type="button">E-Commerce</button>
+<button class="skill-filter-btn project-filter-btn" data-project-filter="landing" type="button">Landing Pages</button>
+</div>
+</div>
+<!-- Flagship Showcase Spotlight -->
+<div class="glass-card glow-card mb-4 overflow-hidden reveal" data-project-category="creative">
+<div class="row g-0 align-items-center">
+<div class="col-lg-6 project-media" style="aspect-ratio: 16 / 10; border-bottom: 0; border-right: 1px solid var(--border-subtle);">
+<img alt="Developer workspace with code on a laptop" loading="lazy" decoding="async" src="images/project-portfolio.jpg">
+<div class="project-overlay"></div>
+<span class="project-badge-float"><i class="bi bi-stars me-1"></i>Flagship Showcase</span>
+</div>
+<div class="col-lg-6 p-4 p-xl-5">
+<div class="font-mono small text-info mb-2">CASE STUDY 01 // FEATURED ARCHITECTURE</div>
+<h3 class="font-display h3 fw-bold mb-3">Personal Portfolio Website</h3>
+<p class="text-secondary mb-4">
+                Award-inspired dark-mode developer brand platform built from scratch with HTML5, CSS3, Bootstrap 5, and Vanilla JavaScript—featuring custom cursor physics, 3D CSS core geometry, particle networks, and 60fps scroll choreography.
+              </p>
+<div class="row g-2 mb-4">
+<div class="col-4">
+<div class="p-2 px-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle);">
+<div class="font-display fw-bold text-info tabular-nums">99+</div>
+<div class="small text-secondary" style="font-size: 0.72rem;">Lighthouse</div>
+</div>
+</div>
+<div class="col-4">
+<div class="p-2 px-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle);">
+<div class="font-display fw-bold text-info tabular-nums">60 FPS</div>
+<div class="small text-secondary" style="font-size: 0.72rem;">Animations</div>
+</div>
+</div>
+<div class="col-4">
+<div class="p-2 px-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle);">
+<div class="font-display fw-bold text-info tabular-nums">0</div>
+<div class="small text-secondary" style="font-size: 0.72rem;">Heavy Frameworks</div>
+</div>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<button class="btn-magnetic btn-primary-glow py-2 px-3 fs-6 project-demo-btn" data-desc="Futuristic dark-mode developer portfolio with custom cursor, 3D CSS abstract core, particle network, and interactive timeline." data-img="images/project-portfolio.jpg" data-tech="HTML5, CSS3, Bootstrap 5, Vanilla JavaScript" data-title="Personal Portfolio Website" type="button">
+<span>Launch Preview</span>
+<i class="bi bi-box-arrow-up-right"></i>
+</button>
+<a class="btn-magnetic btn-glass-outline py-2 px-3 fs-6" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+<span>Source Code</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="row g-4" id="projects-grid">
+<!-- Project 1 -->
+<div class="col-lg-6 project-grid-item reveal" data-project-category="creative">
+<article class="glass-card glow-card project-card tilt-card">
+<div class="project-media">
+<img alt="Developer workspace with code on a laptop" loading="lazy" decoding="async" src="images/project-portfolio.jpg"/>
+<div class="project-overlay"></div>
+<span class="project-badge-float">01 / Creative Dev</span>
+</div>
+<div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+<div>
+<h3 class="font-display h4 fw-bold mb-2">Personal Portfolio Website</h3>
+<p class="small text-secondary mb-3">
+                    A futuristic dark-mode developer brand experience featuring custom cursor physics, particle fields, CSS 3D geometry, and smooth scroll choreography.
+                  </p>
+<div class="d-flex flex-wrap gap-2 mb-4">
+<span class="tech-pill">HTML5</span>
+<span class="tech-pill">CSS3</span>
+<span class="tech-pill">Bootstrap 5</span>
+<span class="tech-pill">Vanilla JS</span>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<button class="btn-magnetic btn-primary-glow py-2 px-3 fs-6 project-demo-btn" data-desc="Futuristic dark-mode developer portfolio with custom cursor, 3D CSS abstract core, particle network, and interactive timeline." data-img="images/project-portfolio.jpg" data-tech="HTML5, CSS3, Bootstrap 5, Vanilla JavaScript" data-title="Personal Portfolio Website" type="button">
+<span>Live Demo</span>
+<i class="bi bi-box-arrow-up-right"></i>
+</button>
+<a class="btn-magnetic btn-glass-outline py-2 px-3 fs-6" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+<span>Source Code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Project 2 -->
+<div class="col-lg-6 project-grid-item reveal reveal-delay-1" data-project-category="landing">
+<article class="glass-card glow-card project-card tilt-card">
+<div class="project-media">
+<img alt="Modern gym interior with strength-training equipment" loading="lazy" decoding="async" src="images/project-fitness.jpg"/>
+<div class="project-overlay"></div>
+<span class="project-badge-float">02 / Sports &amp; Health</span>
+</div>
+<div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+<div>
+<h3 class="font-display h4 fw-bold mb-2">Gym &amp; Fitness Website</h3>
+<p class="small text-secondary mb-3">
+                    High-energy athletic club platform with interactive class schedules, membership tier comparisons, trainer profiles, and BMI/macro calculator.
+                  </p>
+<div class="d-flex flex-wrap gap-2 mb-4">
+<span class="tech-pill">HTML5</span>
+<span class="tech-pill">CSS3</span>
+<span class="tech-pill">Bootstrap 5</span>
+<span class="tech-pill">JavaScript</span>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<button class="btn-magnetic btn-primary-glow py-2 px-3 fs-6 project-demo-btn" data-desc="Modern athletic fitness hub with dynamic class timetable filtering, membership selector, and responsive mobile booking flow." data-img="images/project-fitness.jpg" data-tech="HTML5, CSS3, Bootstrap 5, Vanilla JavaScript" data-title="Gym &amp; Fitness Website" type="button">
+<span>Live Demo</span>
+<i class="bi bi-box-arrow-up-right"></i>
+</button>
+<a class="btn-magnetic btn-glass-outline py-2 px-3 fs-6" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+<span>Source Code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Project 3 -->
+<div class="col-lg-6 project-grid-item reveal" data-project-category="ecommerce">
+<article class="glass-card glow-card project-card tilt-card">
+<div class="project-media">
+<img alt="Red sneaker displayed as an e-commerce product" loading="lazy" decoding="async" src="images/project-store.jpg"/>
+<div class="project-overlay"></div>
+<span class="project-badge-float">03 / E-Commerce</span>
+</div>
+<div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+<div>
+<h3 class="font-display h4 fw-bold mb-2">E-Commerce Fan Store</h3>
+<p class="small text-secondary mb-3">
+                    Sleek digital merchandise storefront featuring category filtering, quick-view product modals, live cart drawer updates, and smooth checkout UI.
+                  </p>
+<div class="d-flex flex-wrap gap-2 mb-4">
+<span class="tech-pill">HTML5</span>
+<span class="tech-pill">CSS3</span>
+<span class="tech-pill">Bootstrap 5</span>
+<span class="tech-pill">JavaScript</span>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<button class="btn-magnetic btn-primary-glow py-2 px-3 fs-6 project-demo-btn" data-desc="Interactive fan merchandise store with instant search, size/color variant selection, and persistent Vanilla JS shopping cart." data-img="images/project-store.jpg" data-tech="HTML5, CSS3, Bootstrap 5, Vanilla JavaScript" data-title="E-Commerce Fan Store" type="button">
+<span>Live Demo</span>
+<i class="bi bi-box-arrow-up-right"></i>
+</button>
+<a class="btn-magnetic btn-glass-outline py-2 px-3 fs-6" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+<span>Source Code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Project 4 -->
+<div class="col-lg-6 project-grid-item reveal reveal-delay-1" data-project-category="landing">
+<article class="glass-card glow-card project-card tilt-card">
+<div class="project-media">
+<img alt="Business analytics charts on a laptop screen" loading="lazy" decoding="async" src="images/project-saas.jpg"/>
+<div class="project-overlay"></div>
+<span class="project-badge-float">04 / SaaS &amp; Growth</span>
+</div>
+<div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+<div>
+<h3 class="font-display h4 fw-bold mb-2">Business Landing Page</h3>
+<p class="small text-secondary mb-3">
+                    Conversion-focused B2B SaaS landing page engineered with modular glassmorphic sections, pricing toggles, and crisp lead-capture flows.
+                  </p>
+<div class="d-flex flex-wrap gap-2 mb-4">
+<span class="tech-pill">HTML5</span>
+<span class="tech-pill">CSS3</span>
+<span class="tech-pill">Bootstrap 5</span>
+<span class="tech-pill">Responsive UI</span>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<button class="btn-magnetic btn-primary-glow py-2 px-3 fs-6 project-demo-btn" data-desc="High-converting SaaS marketing landing page with monthly/annual pricing switch, interactive FAQ accordion, and scroll-reveal metrics." data-img="images/project-saas.jpg" data-tech="HTML5, CSS3, Bootstrap 5, Vanilla JavaScript" data-title="Business Landing Page" type="button">
+<span>Live Demo</span>
+<i class="bi bi-box-arrow-up-right"></i>
+</button>
+<a class="btn-magnetic btn-glass-outline py-2 px-3 fs-6" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+<span>Source Code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         5. MY SERVICES
+         ====================================================================== -->
+<section class="section-pad" id="services">
+<div class="container">
+<div class="mb-5 reveal">
+<span class="section-eyebrow">My Services</span>
+<h2 class="section-title text-gradient">What I Craft For Clients</h2>
+</div>
+<div class="row g-4">
+<div class="col-lg-6 reveal">
+<div class="glass-card glow-card service-card">
+<div class="service-icon"><i class="bi bi-code-square"></i></div>
+<h3 class="font-display h4 fw-bold mb-2">Frontend Development</h3>
+<p class="text-secondary mb-0">
+                Production-grade, semantic HTML5, CSS3, Bootstrap 5, and Vanilla JavaScript architectures built for speed, accessibility, and maintainability.
+              </p>
+</div>
+</div>
+<div class="col-lg-6 reveal reveal-delay-1">
+<div class="glass-card glow-card service-card">
+<div class="service-icon"><i class="bi bi-display"></i></div>
+<h3 class="font-display h4 fw-bold mb-2">Responsive Website Design</h3>
+<p class="text-secondary mb-0">
+                Pixel-accurate layouts that adapt fluidly across ultra-wide desktops, laptops, tablets, and mobile screens without compromising visual hierarchy.
+              </p>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 reveal">
+<div class="glass-card glow-card service-card">
+<div class="service-icon"><i class="bi bi-rocket-takeoff"></i></div>
+<h3 class="font-display h5 fw-bold mb-2">Landing Page Development</h3>
+<p class="small text-secondary mb-0">
+                High-converting product and campaign pages with persuasive storytelling, fast load times, and clear calls to action.
+              </p>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+<div class="glass-card glow-card service-card">
+<div class="service-icon"><i class="bi bi-arrow-repeat"></i></div>
+<h3 class="font-display h5 fw-bold mb-2">Website Redesign</h3>
+<p class="small text-secondary mb-0">
+                Transforming outdated websites into modern, futuristic digital experiences with upgraded typography, contrast, and UX.
+              </p>
+</div>
+</div>
+<div class="col-md-12 col-lg-4 reveal reveal-delay-2">
+<div class="glass-card glow-card service-card">
+<div class="service-icon"><i class="bi bi-magic"></i></div>
+<h3 class="font-display h5 fw-bold mb-2">Interactive UI Development</h3>
+<p class="small text-secondary mb-0">
+                Custom micro-interactions, 3D tilt cards, scroll choreography, and buttery 60fps animations that elevate brand perception.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         6. MY JOURNEY (ANIMATED VERTICAL TIMELINE)
+         ====================================================================== -->
+<section class="section-pad" id="journey">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-4 reveal">
+<span class="section-eyebrow">My Journey</span>
+<h2 class="section-title text-gradient">Evolution &amp; Milestones</h2>
+<p class="text-secondary mb-4">
+              Click any milestone along the timeline or step through the phases to explore how my engineering stack evolved.
+            </p>
+<!-- Interactive Phase Inspector Card -->
+<div class="glass-card glow-card p-4" id="journey-inspector">
+<div class="d-flex justify-content-between align-items-center mb-2">
+<span class="font-mono small text-info" id="inspector-phase">PHASE 01 / 05</span>
+<span class="badge rounded-pill bg-primary bg-opacity-10 text-info border border-info border-opacity-25 font-mono" id="inspector-year" style="font-size: 0.7rem;">Foundation</span>
+</div>
+<h3 class="font-display h5 fw-bold mb-2" id="inspector-title">Started Learning Web Development</h3>
+<p class="small text-secondary mb-3" id="inspector-detail">
+                Built a strong mental model of how browsers parse HTML, style layouts, and deliver fast web pages across devices.
+              </p>
+<div class="d-flex flex-wrap gap-2 mb-3" id="inspector-tags">
+<span class="tech-pill">Web Fundamentals</span>
+<span class="tech-pill">VS Code</span>
+<span class="tech-pill">DevTools</span>
+</div>
+<div aria-label="Jump to timeline phase" class="d-flex gap-1 mb-3" role="group">
+<button class="btn btn-sm flex-fill font-mono journey-step-pill active" data-jump="0" style="font-size: 0.72rem; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.55); color: #fff;" type="button">01</button>
+<button class="btn btn-sm flex-fill font-mono journey-step-pill" data-jump="1" style="font-size: 0.72rem; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary);" type="button">02</button>
+<button class="btn btn-sm flex-fill font-mono journey-step-pill" data-jump="2" style="font-size: 0.72rem; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary);" type="button">03</button>
+<button class="btn btn-sm flex-fill font-mono journey-step-pill" data-jump="3" style="font-size: 0.72rem; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary);" type="button">04</button>
+<button class="btn btn-sm flex-fill font-mono journey-step-pill" data-jump="4" style="font-size: 0.72rem; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary);" type="button">05</button>
+</div>
+<div class="d-flex align-items-center justify-content-between gap-2 pt-2 border-top border-white border-opacity-10">
+<button class="btn btn-sm btn-outline-light rounded-pill px-3" id="journey-prev-btn" type="button">
+<i class="bi bi-arrow-left me-1"></i>Prev
+                </button>
+<div class="font-mono small text-secondary tabular-nums" id="inspector-step-dots">1 / 5</div>
+<button class="btn btn-sm btn-outline-info rounded-pill px-3" id="journey-next-btn" type="button">
+                  Next<i class="bi bi-arrow-right ms-1"></i>
+</button>
+</div>
+</div>
+</div>
+<div class="col-lg-8">
+<div class="timeline-wrapper" id="timeline-wrapper">
+<div aria-hidden="true" class="timeline-track">
+<div class="timeline-progress" id="timeline-progress"></div>
+</div>
+<div aria-pressed="true" class="timeline-item reveal" data-detail="Built a strong mental model of how browsers parse HTML, style layouts, and deliver fast web pages across devices." data-phase="PHASE 01 / 05" data-step="0" data-tags="Web Fundamentals,VS Code,DevTools" data-title="Started Learning Web Development" data-year="Foundation" role="button" tabindex="0">
+<div class="timeline-node"></div>
+<div class="glass-card glow-card p-4 timeline-card active-timeline-card" style="border-color: rgba(56, 189, 248, 0.55); box-shadow: 0 0 28px rgba(59, 130, 246, 0.16);">
+<div class="d-flex justify-content-between align-items-center">
+<span class="font-mono small text-info">Phase 01</span>
+<span class="font-mono small text-secondary">Click to inspect <i class="bi bi-chevron-right"></i></span>
+</div>
+<h3 class="font-display h5 fw-bold mt-1 mb-2">Started Learning Web Development</h3>
+<p class="small text-secondary mb-0">Discovered the web platform, browser fundamentals, and how code translates directly into visual experiences.</p>
+</div>
+</div>
+<div aria-pressed="false" class="timeline-item reveal" data-detail="Mastered semantic HTML5, modern CSS3 Grid and Flexbox layouts, responsive breakpoints, and Bootstrap 5 component systems." data-phase="PHASE 02 / 05" data-step="1" data-tags="HTML5,CSS3 Grid &amp; Flexbox,Bootstrap 5" data-title="Learned HTML &amp; CSS" data-year="UI Craft" role="button" tabindex="0">
+<div class="timeline-node"></div>
+<div class="glass-card glow-card p-4 timeline-card">
+<div class="d-flex justify-content-between align-items-center">
+<span class="font-mono small text-info">Phase 02</span>
+<span class="font-mono small text-secondary">Click to inspect <i class="bi bi-chevron-right"></i></span>
+</div>
+<h3 class="font-display h5 fw-bold mt-1 mb-2">Learned HTML &amp; CSS</h3>
+<p class="small text-secondary mb-0">Mastered semantic HTML5, modern CSS3 Grid and Flexbox layouts, responsive breakpoints, and Bootstrap 5.</p>
+</div>
+</div>
+<div aria-pressed="false" class="timeline-item reveal" data-detail="Collaborated with senior developers on production interfaces, practiced Git/GitHub pull-request workflows, and shipped responsive client pages." data-phase="PHASE 03 / 05" data-step="2" data-tags="Git &amp; GitHub,Team Workflows,Production UI" data-title="Completed Internship" data-year="Industry" role="button" tabindex="0">
+<div class="timeline-node"></div>
+<div class="glass-card glow-card p-4 timeline-card">
+<div class="d-flex justify-content-between align-items-center">
+<span class="font-mono small text-info">Phase 03</span>
+<span class="font-mono small text-secondary">Click to inspect <i class="bi bi-chevron-right"></i></span>
+</div>
+<h3 class="font-display h5 fw-bold mt-1 mb-2">Completed Internship</h3>
+<p class="small text-secondary mb-0">Collaborated on real-world production web interfaces, practiced Git/GitHub workflows, and shipped responsive client pages.</p>
+</div>
+</div>
+<div aria-pressed="false" class="timeline-item reveal" data-detail="Built dynamic DOM interactions, custom animations, IntersectionObserver scroll reveals, and interactive web apps with Vanilla JS." data-phase="PHASE 04 / 05" data-step="3" data-tags="Vanilla JavaScript,DOM API,60 FPS Motion" data-title="Started Learning JavaScript" data-year="Interactivity" role="button" tabindex="0">
+<div class="timeline-node"></div>
+<div class="glass-card glow-card p-4 timeline-card">
+<div class="d-flex justify-content-between align-items-center">
+<span class="font-mono small text-info">Phase 04</span>
+<span class="font-mono small text-secondary">Click to inspect <i class="bi bi-chevron-right"></i></span>
+</div>
+<h3 class="font-display h5 fw-bold mt-1 mb-2">Started Learning JavaScript</h3>
+<p class="small text-secondary mb-0">Built dynamic DOM interactions, custom animations, form validation, and interactive web applications with Vanilla JS.</p>
+</div>
+</div>
+<div aria-pressed="false" class="timeline-item reveal" data-detail="Expanding into server-side engineering, RESTful APIs, data handling, and full-stack architecture using Python." data-phase="PHASE 05 / 05" data-step="4" data-tags="Python,Backend APIs,Full Stack" data-title="Exploring Python Backend Development" data-year="Present" role="button" tabindex="0">
+<div class="timeline-node"></div>
+<div class="glass-card glow-card p-4 timeline-card">
+<div class="d-flex justify-content-between align-items-center">
+<span class="font-mono small text-info">Phase 05 — Present</span>
+<span class="font-mono small text-secondary">Click to inspect <i class="bi bi-chevron-right"></i></span>
+</div>
+<h3 class="font-display h5 fw-bold mt-1 mb-2">Exploring Python Backend Development</h3>
+<p class="small text-secondary mb-0">Expanding into server-side engineering, APIs, and full-stack architecture using Python.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================
+         7. CONTACT SECTION
+         ====================================================================== -->
+<section class="section-pad" id="contact">
+<div class="container">
+<div class="text-center mb-5 reveal">
+<span class="section-eyebrow justify-content-center">Get In Touch</span>
+<h2 class="section-title text-gradient mx-auto" style="max-width: 18ch;">
+            LET'S BUILD SOMETHING AMAZING TOGETHER.
+          </h2>
+<p class="text-secondary mx-auto mb-0" style="max-width: 52ch;">
+            Ready to launch your next web experience? Send a direct transmission or connect across platforms.
+          </p>
+</div>
+<div class="row g-4 align-items-stretch">
+<div class="col-lg-5 d-flex flex-column gap-3 reveal">
+<div class="glass-card glow-card p-4 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<div class="d-flex align-items-center justify-content-between mb-2">
+<h3 class="font-display h4 fw-bold mb-0">Direct Contact</h3>
+<span class="font-mono small text-success d-inline-flex align-items-center gap-2">
+<span class="status-dot"></span>
+<span>&lt; 24h Reply</span>
+</span>
+</div>
+<p class="small text-secondary mb-4">
+                  Have a project, collaboration, or engineering role in mind? Reach out directly or connect on social platforms.
+                </p>
+<div class="p-3 rounded-4 mb-3 d-flex align-items-center justify-content-between gap-2" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1);">
+<div class="d-flex align-items-center gap-3 overflow-hidden">
+<div class="skill-icon-box flex-shrink-0"><i class="bi bi-envelope-at"></i></div>
+<div class="overflow-hidden">
+<div class="small text-secondary">Email Address</div>
+<div class="font-mono small text-white text-truncate" id="contact-email-text">zaighamsyed1807@gmail.com</div>
+</div>
+</div>
+<button class="btn btn-sm btn-outline-info rounded-pill px-3 flex-shrink-0" id="copy-email-btn" type="button">
+<i class="bi bi-copy me-1"></i>Copy
+                  </button>
+</div>
+</div>
+<div class="d-flex flex-column gap-2 mt-3">
+<a class="glass-card glow-card social-link-card" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<div class="d-flex align-items-center gap-3">
+<i class="bi bi-github fs-4 text-info"></i>
+<div>
+<div class="fw-semibold">GitHub</div>
+<div class="small text-secondary">Explore repositories &amp; code</div>
+</div>
+</div>
+<i class="bi bi-arrow-up-right text-secondary"></i>
+</a>
+<a class="glass-card glow-card social-link-card" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<div class="d-flex align-items-center gap-3">
+<i class="bi bi-linkedin fs-4 text-primary"></i>
+<div>
+<div class="fw-semibold">LinkedIn</div>
+<div class="small text-secondary">Connect professionally</div>
+</div>
+</div>
+<i class="bi bi-arrow-up-right text-secondary"></i>
+</a>
+<a class="glass-card glow-card social-link-card" href="https://instagram.com" rel="noopener noreferrer" target="_blank">
+<div class="d-flex align-items-center gap-3">
+<i class="bi bi-instagram fs-4 text-danger"></i>
+<div>
+<div class="fw-semibold">Instagram</div>
+<div class="small text-secondary">Follow on Instagram</div>
+</div>
+</div>
+<i class="bi bi-arrow-up-right text-secondary"></i>
+</a>
+<a class="glass-card glow-card social-link-card" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<div class="d-flex align-items-center gap-3">
+<i class="bi bi-whatsapp fs-4 text-success"></i>
+<div>
+<div class="fw-semibold">WhatsApp</div>
+<div class="small text-secondary">Message me directly</div>
+</div>
+</div>
+<i class="bi bi-arrow-up-right text-secondary"></i>
+</a>
+</div>
+</div>
+</div>
+<div class="col-lg-7 reveal reveal-delay-1">
+<form class="glass-card glow-card p-4 p-md-5 h-100 position-relative" id="contact-form" novalidate="">
+<div class="mb-4">
+<div class="small font-mono text-secondary mb-2">Quick Topic</div>
+<p class="small text-secondary mb-3">Sending opens a pre-filled draft in your email app; you can review and send it there.</p>
+<div class="d-flex flex-wrap gap-2">
+<button class="skill-filter-btn topic-pill-btn" data-topic="New Web Application" type="button">Web App</button>
+<button class="skill-filter-btn topic-pill-btn" data-topic="Landing Page / Portfolio" type="button">Landing Page</button>
+<button class="skill-filter-btn topic-pill-btn" data-topic="Website Redesign &amp; UI Upgrade" type="button">UI Redesign</button>
+<button class="skill-filter-btn topic-pill-btn" data-topic="Software Engineering Opportunity" type="button">Full-Time Role</button>
+</div>
+</div>
+<div class="row g-3" id="contact-form-fields">
+<div class="col-md-6">
+<label class="form-label small text-secondary font-mono" for="contactName">Name</label>
+<input class="form-control form-control-futuristic" id="contactName" placeholder="Your full name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label small text-secondary font-mono" for="contactEmail">Email</label>
+<input class="form-control form-control-futuristic" id="contactEmail" placeholder="you@domain.com" required="" type="email"/>
+</div>
+<div class="col-12">
+<label class="form-label small text-secondary font-mono" for="contactSubject">Subject</label>
+<input class="form-control form-control-futuristic" id="contactSubject" placeholder="Project inquiry or collaboration" required="" type="text"/>
+</div>
+<div class="col-12">
+<div class="d-flex justify-content-between align-items-center mb-1">
+<label class="form-label small text-secondary font-mono mb-0" for="contactMessage">Message</label>
+<span class="font-mono small text-secondary tabular-nums" id="message-char-count">0 / 500</span>
+</div>
+<textarea class="form-control form-control-futuristic" id="contactMessage" maxlength="500" placeholder="Tell me about your project, goals, and timeline..." required="" rows="4"></textarea>
+</div>
+<div class="col-12 pt-2 d-flex flex-wrap align-items-center justify-content-between gap-3">
+<button class="btn-magnetic btn-primary-glow" type="submit">
+<span>Send Message</span>
+<i class="bi bi-send"></i>
+</button>
+<span aria-live="polite" class="small font-mono text-info" id="form-feedback" role="status"></span>
+<a class="small text-info d-none" href="mailto:zaighamsyed1807@gmail.com" id="contact-email-fallback">Open email draft</a>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ======================================================================
+       8. FUTURISTIC FOOTER
+       ====================================================================== -->
+<footer class="position-relative pt-5 pb-4 overflow-hidden" style="background: linear-gradient(180deg, rgba(5, 6, 10, 0) 0%, rgba(11, 13, 20, 0.92) 30%, #05060a 100%);">
+<div style="position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.55) 30%, rgba(139, 92, 246, 0.65) 70%, transparent 100%);"></div>
+<div class="container pt-3">
+<div class="glass-card glow-card p-4 p-md-5 mb-4">
+<div class="row gy-4 align-items-center justify-content-between">
+<div class="col-lg-4 text-center text-lg-start">
+<a class="brand-mark mb-3" href="#hero">
+<span class="brand-badge">ZS</span>
+<span>ZAIGHAM SHAH</span>
+</a>
+<p class="small text-secondary mb-3 mx-auto mx-lg-0" style="max-width: 34ch;">
+              Full Stack Developer &amp; Software Engineer building futuristic, high-performance digital experiences.
+            </p>
+<div class="status-pill mb-0" style="padding: 0.35rem 0.85rem; font-size: 0.72rem;">
+<span class="status-dot"></span>
+<span>Available for Projects</span>
+</div>
+</div>
+<div class="col-lg-4 text-center text-lg-start">
+<div class="font-mono small text-info mb-3">NAVIGATION</div>
+<div class="row row-cols-2 g-2 small footer-nav-links">
+<div class="col"><a class="text-secondary text-decoration-none" href="#hero">01. Home</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#about">02. About</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#skills">03. Skills</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#projects">04. Projects</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#services">05. Services</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#journey">06. Journey</a></div>
+<div class="col"><a class="text-secondary text-decoration-none" href="#contact">07. Contact</a></div>
+</div>
+</div>
+<div class="col-lg-4 d-flex flex-column align-items-center align-items-lg-end gap-3">
+<div aria-label="Social links" class="footer-social-links d-flex align-items-center justify-content-center justify-content-lg-end gap-2" role="group">
+<a aria-label="GitHub" class="btn-magnetic btn-glass-outline p-2 rounded-circle" href="https://github.com/zeghamsyed1807" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-github"></i>
+</a>
+<a aria-label="LinkedIn" class="btn-magnetic btn-glass-outline p-2 rounded-circle" href="https://linkedin.com/in/zaighamsyed" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-linkedin"></i>
+</a>
+<a aria-label="Instagram" class="btn-magnetic btn-glass-outline p-2 rounded-circle" href="https://www.instagram.com/syed_zaigham18/" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+<a aria-label="WhatsApp" class="btn-magnetic btn-glass-outline p-2 rounded-circle" href="https://wa.me/923027691340" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-whatsapp"></i>
+</a>
+<a aria-label="Email" class="btn-magnetic btn-glass-outline p-2 rounded-circle" href="mailto:zaighamsyed1807@gmail.com" rel="noopener noreferrer" target="_blank">
+<i class="bi bi-envelope"></i>
+</a>
+</div>
+<button class="btn-magnetic btn-primary-glow py-2 px-4 fs-6" id="back-to-top" type="button">
+<span>Back to Top</span>
+<i class="bi bi-arrow-up"></i>
+</button>
+</div>
+</div>
+</div>
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-secondary px-1 mb-2">
+<div>© 2026 Zaigham Shah. All rights reserved.</div>
+<div class="font-mono" style="font-size: 0.75rem;">HTML5 · CSS3 · Bootstrap 5 · Vanilla JS</div>
+</div>
+<div aria-hidden="true" class="footer-wordmark text-center font-display fw-bold user-select-none">
+        ZAIGHAM SHAH
+      </div>
+</div>
+</footer>
+<!-- Interactive Project Live Demo Modal -->
+<div aria-hidden="true" aria-labelledby="demoModalTitle" class="modal fade modal-futuristic" id="projectDemoModal" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content overflow-hidden">
+<div class="modal-header border-bottom border-white border-opacity-10">
+<h3 class="modal-title font-display h5 fw-bold" id="demoModalTitle">Project Preview</h3>
+<button aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body p-4">
+<img alt="Project preview" class="w-100 rounded-4 mb-3 border border-white border-opacity-10" id="demoModalImg" src="" style="max-height: 360px; object-fit: cover;"/>
+<p class="text-secondary mb-3" id="demoModalDesc"></p>
+<div class="font-mono small text-info" id="demoModalTech"></div>
+</div>
+<div class="modal-footer border-top border-white border-opacity-10">
+<button class="btn-magnetic btn-glass-outline py-2 px-3" data-bs-dismiss="modal" type="button">Close Preview</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bootstrap 5.3.3 Bundle JS -->
+
+<!-- Vanilla JavaScript: All Animations & Interactions -->
+
+<script src="js/main.js"></script></body></html>
